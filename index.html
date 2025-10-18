@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Programs &amp; Events 2026 | National Lacrosse Collective</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cabin:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div class="branding">
+        <span class="logo">National Lacrosse Collective</span>
+        <p class="tagline">Programs &amp; Events 2026</p>
+      </div>
+      <nav class="main-nav">
+        <a href="#schedule">Schedule</a>
+        <a href="#calendar">Calendar</a>
+        <a href="#programs">Programs</a>
+        <a href="#registration">Register</a>
+        <a href="#resources">Resources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container hero-content">
+        <div>
+          <p class="eyebrow">Future-ready opportunities</p>
+          <h1>Discover the 2026 Programs, Camps, Clinics &amp; Tournaments</h1>
+          <p class="lead">
+            Explore a comprehensive slate of competitive and skills-building experiences designed to elevate every
+            athlete. Build your custom season, secure scholarships, and register in one seamless destination.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#schedule">Explore schedule</a>
+            <a class="btn btn-secondary" href="#registration">Register now</a>
+          </div>
+        </div>
+        <div class="expansion-callouts" data-role="expansion-callouts" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section" id="schedule">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>2026 Event Schedule</h2>
+            <p>Browse camps, clinics, and tournaments by state and city. OH, NY, and PA schedules will return in 2027.</p>
+          </div>
+          <div class="section-actions">
+            <button class="btn btn-outline" data-action="download-guide">Download full guide</button>
+          </div>
+        </div>
+        <div class="schedule-container" data-role="schedule-container"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="calendar">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Calendar at a Glance</h2>
+            <p>Toggle between month and agenda views to quickly pinpoint the perfect dates for your athlete.</p>
+          </div>
+          <div class="view-toggle" data-role="calendar-view-toggle" role="tablist" aria-label="Calendar view mode">
+            <button class="view-toggle__button is-active" data-view="month" role="tab" aria-selected="true">Month</button>
+            <button class="view-toggle__button" data-view="agenda" role="tab" aria-selected="false">Agenda</button>
+          </div>
+        </div>
+        <div class="calendar" data-role="calendar">
+          <div class="calendar-controls">
+            <button class="calendar-controls__button" data-action="prev-month" aria-label="Previous month">&#8592;</button>
+            <div class="calendar-controls__label" data-role="calendar-month-label"></div>
+            <button class="calendar-controls__button" data-action="next-month" aria-label="Next month">&#8594;</button>
+          </div>
+          <div class="calendar-month-view" data-role="calendar-month" role="tabpanel" aria-hidden="false"></div>
+          <div class="calendar-agenda-view is-hidden" data-role="calendar-agenda" role="tabpanel" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="programs">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Program Deep-Dives</h2>
+            <p>Preview the training focus, college exposure opportunities, and travel expectations for every program.</p>
+          </div>
+        </div>
+        <div class="program-grid" data-role="program-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="registration">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Secure Your Roster Spot</h2>
+            <p>Complete the registration form to reserve placement. A confirmation email arrives once the request is processed.</p>
+          </div>
+        </div>
+        <form id="registration-form" class="registration-form" novalidate>
+          <fieldset class="form-section">
+            <legend>Participant information</legend>
+            <div class="form-grid">
+              <div class="form-field" data-field="childName">
+                <label for="childName">Participant name<span aria-hidden="true">*</span></label>
+                <input id="childName" name="childName" type="text" required placeholder="Jordan Taylor" autocomplete="name" />
+                <p class="error-message" aria-live="polite"></p>
+              </div>
+              <div class="form-field" data-field="dob">
+                <label for="dob">Date of birth<span aria-hidden="true">*</span></label>
+                <input id="dob" name="dob" type="date" required />
+                <p class="error-message" aria-live="polite"></p>
+              </div>
+              <div class="form-field" data-field="graduationYear">
+                <label for="graduationYear">Graduation year<span aria-hidden="true">*</span></label>
+                <select id="graduationYear" name="graduationYear" required>
+                  <option value="">Select year</option>
+                  <option value="2026">2026</option>
+                  <option value="2027">2027</option>
+                  <option value="2028">2028</option>
+                  <option value="2029">2029</option>
+                  <option value="2030">2030</option>
+                </select>
+                <p class="error-message" aria-live="polite"></p>
+              </div>
+              <div class="form-field" data-field="positions">
+                <label for="positions">Primary positions</label>
+                <input id="positions" name="positions" type="text" placeholder="Midfield, Attack" />
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-section">
+            <legend>Guardian information</legend>
+            <div class="form-grid">
+              <div class="form-field" data-field="guardianName">
+                <label for="guardianName">Guardian name<span aria-hidden="true">*</span></label>
+                <input id="guardianName" name="guardianName" type="text" required placeholder="Alex Taylor" autocomplete="name" />
+                <p class="error-message" aria-live="polite"></p>
+              </div>
+              <div class="form-field" data-field="guardianEmail">
+                <label for="guardianEmail">Guardian email<span aria-hidden="true">*</span></label>
+                <input id="guardianEmail" name="guardianEmail" type="email" required placeholder="alex@email.com" autocomplete="email" />
+                <p class="error-message" aria-live="polite"></p>
+              </div>
+              <div class="form-field" data-field="guardianPhone">
+                <label for="guardianPhone">Guardian phone<span aria-hidden="true">*</span></label>
+                <input id="guardianPhone" name="guardianPhone" type="tel" required placeholder="555-123-4567" autocomplete="tel" />
+                <p class="error-message" aria-live="polite"></p>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-section">
+            <legend>Program selection &amp; scholarships</legend>
+            <div class="form-grid">
+              <div class="form-field" data-field="programId">
+                <label for="programId">Preferred program<span aria-hidden="true">*</span></label>
+                <select id="programId" name="programId" required data-role="program-select">
+                  <option value="">Select program</option>
+                </select>
+                <p class="error-message" aria-live="polite"></p>
+              </div>
+              <div class="form-field" data-field="eventPreference">
+                <label for="eventPreference">Event preference</label>
+                <select id="eventPreference" name="eventPreference" data-role="event-select">
+                  <option value="">Select location</option>
+                </select>
+              </div>
+              <div class="form-field" data-field="scholarship">
+                <label for="scholarship">Scholarship request<span aria-hidden="true">*</span></label>
+                <select id="scholarship" name="scholarship" required>
+                  <option value="">Select an option</option>
+                  <option value="no">No, full tuition</option>
+                  <option value="partial">Yes, partial scholarship</option>
+                  <option value="full">Yes, full scholarship consideration</option>
+                </select>
+                <p class="error-message" aria-live="polite"></p>
+              </div>
+              <div class="form-field form-field--full" data-field="notes">
+                <label for="notes">Additional notes</label>
+                <textarea id="notes" name="notes" rows="4" placeholder="Tell us about the athlete&#39;s goals or accommodations."></textarea>
+              </div>
+              <div class="form-field form-checkbox">
+                <label>
+                  <input type="checkbox" name="updatesOptIn" value="yes" />
+                  Keep me updated on new multi-state launches and roster announcements.
+                </label>
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="form-status" data-role="form-status" aria-live="polite"></div>
+          <button class="btn btn-primary" type="submit">Submit registration</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" id="resources">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Downloadable Resources</h2>
+            <p>Share these resources with families, coaches, and administrators as you prepare for the season.</p>
+          </div>
+        </div>
+        <div class="resource-grid" data-role="resource-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 National Lacrosse Collective. All rights reserved.</p>
+      <p class="footer-note">Interested in hosting? Email <a href="mailto:events@nlcollective.org">events@nlcollective.org</a></p>
+    </div>
+  </footer>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>

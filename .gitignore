@@ -1,0 +1,15 @@
+# General dependencies
+node_modules/
+
+# Build artifacts
+dist/
+build/
+
+# Logs and temporary files
+*.log
+*.tmp
+.tmp/
+
+# OS files
+.DS_Store
+Thumbs.db
