@@ -42,23 +42,48 @@ export default function HomePage() {
           Explore our news hub to catch up on press releases, event recaps, and stories that
           highlight our 2026 programming milestones.
         </p>
-        <Link
-          href="/news"
+        <div
           style={{
-            display: 'inline-flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            marginTop: '2rem',
-            padding: '0.85rem 1.6rem',
-            borderRadius: '999px',
-            backgroundColor: 'var(--color-accent)',
-            color: '#ffffff',
-            fontWeight: 600,
-            boxShadow: 'var(--shadow-sm)'
+            display: 'flex',
+            flexWrap: 'wrap',
+            gap: '0.75rem',
+            marginTop: '2rem'
           }}
         >
-          Visit the News &amp; Blog
-        </Link>
+          <Link
+            href="/news"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              padding: '0.85rem 1.6rem',
+              borderRadius: '999px',
+              backgroundColor: 'var(--color-accent)',
+              color: '#ffffff',
+              fontWeight: 600,
+              boxShadow: 'var(--shadow-sm)'
+            }}
+          >
+            Visit the News &amp; Blog
+          </Link>
+          <Link
+            href="/sponsorship"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              padding: '0.85rem 1.6rem',
+              borderRadius: '999px',
+              backgroundColor: '#ffffff',
+              color: 'var(--color-accent)',
+              fontWeight: 600,
+              border: '1px solid rgba(29, 78, 216, 0.2)',
+              boxShadow: 'var(--shadow-sm)'
+            }}
+          >
+            Explore sponsorships
+          </Link>
+        </div>
       </div>
     </section>
   );

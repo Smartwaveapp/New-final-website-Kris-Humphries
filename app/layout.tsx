@@ -2,13 +2,19 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import './globals.css';
 
+const navigationLinks = [
+  { href: '/news', label: 'News & Blog' },
+  { href: '/sponsorship', label: 'Sponsorship' },
+  { href: '/donate', label: 'Donate' }
+];
+
 export const metadata: Metadata = {
   title: {
-    default: 'News & Blog | Forward Future Initiative',
+    default: 'Forward Future Initiative',
     template: '%s | Forward Future Initiative'
   },
   description:
-    'Read the latest press releases, mentorship highlights, and camp recaps from the Forward Future Initiative community.'
+    'Forward Future Initiative connects sponsors, mentors, and students through immersive STEM programming, scholarships, and community events.'
 };
 
 export default function RootLayout({
@@ -49,16 +55,27 @@ export default function RootLayout({
               >
                 Forward Future Initiative
               </Link>
-              <Link
-                href="/news"
+              <div
                 style={{
-                  fontSize: '0.95rem',
-                  fontWeight: 600,
-                  color: 'var(--color-accent)'
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '1.25rem'
                 }}
               >
-                News &amp; Blog
-              </Link>
+                {navigationLinks.map((link) => (
+                  <Link
+                    key={link.href}
+                    href={link.href}
+                    style={{
+                      fontSize: '0.95rem',
+                      fontWeight: 600,
+                      color: 'var(--color-accent)'
+                    }}
+                  >
+                    {link.label}
+                  </Link>
+                ))}
+              </div>
             </nav>
           </header>
           <main>{children}</main>
