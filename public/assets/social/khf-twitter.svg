@@ -1,0 +1,26 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="twitter-gradient" x1="1200" y1="0" x2="0" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0F172A"/>
+      <stop offset="0.5" stop-color="#1D2B4F"/>
+      <stop offset="1" stop-color="#27406F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" rx="42" fill="url(#twitter-gradient)"/>
+  <circle cx="1030" cy="470" r="150" fill="#7DD3FC" fill-opacity="0.3"/>
+  <circle cx="210" cy="180" r="140" fill="#F77481" fill-opacity="0.45"/>
+  <circle cx="420" cy="450" r="120" fill="#FFB677" fill-opacity="0.4"/>
+  <path d="M206 318C206 260 252 214 310 214H470C528 214 574 260 574 318C574 376 528 422 470 422H310C252 422 206 376 206 318Z" fill="#FFFFFF" fill-opacity="0.15"/>
+  <text x="150" y="250" fill="#FFFFFF" font-family="'Poppins','Segoe UI',sans-serif" font-size="44" letter-spacing="8" font-weight="600">
+    KRIS HUMPHRIES FOUNDATION
+  </text>
+  <text x="150" y="335" fill="#FFFFFF" font-family="'Poppins','Segoe UI',sans-serif" font-size="88" font-weight="700" letter-spacing="2">
+    Play. Lead. Thrive.
+  </text>
+  <text x="150" y="400" fill="#FFFFFF" font-family="'Poppins','Segoe UI',sans-serif" font-size="28" font-weight="500" opacity="0.84">
+    Join us in powering joyful hoops and life-changing mentorship.
+  </text>
+  <text x="150" y="455" fill="#7DD3FC" font-family="'Poppins','Segoe UI',sans-serif" font-size="26" font-weight="600" letter-spacing="4">
+    #FearlessFuture
+  </text>
+</svg>
