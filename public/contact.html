@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1>Contact Us</h1>
+      <nav class="cta-nav">
+        <a class="btn btn-secondary" href="/donate" title="Donate">Donate</a>
+        <a class="btn btn-secondary" href="/register" title="Register">Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container contact-intro">
+      <div class="intro-content">
+        <h2>We'd love to hear from you</h2>
+        <p>Whether you're a parent, potential sponsor, or member of the media, use the form to reach our team. You can also connect via WhatsApp for quick questions.</p>
+        <div class="contact-details">
+          <div>
+            <h3>Contact Details</h3>
+            <p><strong>Email:</strong> hello@example.org</p>
+            <p><strong>Phone:</strong> (555) 123-4567</p>
+            <p><strong>WhatsApp:</strong> <a id="whatsapp-link" class="link" target="_blank" rel="noopener" href="https://wa.me/15551234567?text=Hello!%20I%27d%20like%20to%20learn%20more.">Message us</a></p>
+          </div>
+          <div>
+            <h3>Office Hours</h3>
+            <p>Mon–Fri: 9:00am – 5:00pm ET</p>
+            <p>Sat–Sun: Closed</p>
+            <p>Address: 123 Main St, Suite 200, Anytown, USA</p>
+          </div>
+        </div>
+      </div>
+      <div class="intro-cta">
+        <a class="btn btn-primary" href="#contact-form">Send a message</a>
+        <a class="btn btn-outline" target="_blank" rel="noopener" href="https://wa.me/15551234567?text=Hello!%20I%27d%20like%20to%20learn%20more.">Quick WhatsApp</a>
+      </div>
+    </section>
+
+    <section class="container grid-2">
+      <div>
+        <h2 id="contact-form">Contact form</h2>
+        <form id="contactForm" class="card">
+          <div class="field">
+            <label for="name">Full Name</label>
+            <input id="name" name="name" type="text" required placeholder="Jane Doe">
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required placeholder="jane@example.org">
+          </div>
+          <div class="field">
+            <label for="phone">Phone (optional)</label>
+            <input id="phone" name="phone" type="tel" placeholder="(555) 555-5555">
+          </div>
+          <div class="field">
+            <label for="intent">I am a...</label>
+            <select id="intent" name="intent" required>
+              <option value="">Select an option</option>
+              <option value="parent">Parent</option>
+              <option value="sponsor">Sponsor</option>
+              <option value="media">Media</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">How can we help?</label>
+            <textarea id="message" name="message" rows="6" required placeholder="Tell us more about your inquiry"></textarea>
+          </div>
+          <div class="actions">
+            <button type="submit" class="btn btn-primary">Send</button>
+            <a class="btn btn-outline" target="_blank" rel="noopener" id="whatsapp-button" href="#">WhatsApp instead</a>
+          </div>
+          <p id="contactSuccess" class="success" hidden>Thanks! Your message has been sent. If you need faster help, message us on WhatsApp.</p>
+          <p id="contactError" class="error" hidden>Sorry, something went wrong sending your message. Please try again or use WhatsApp.</p>
+        </form>
+      </div>
+
+      <div>
+        <h2>Where we are active</h2>
+        <p>Active chapters across the United States. Currently serving most states except Ohio (OH), New York (NY), and Pennsylvania (PA).</p>
+        <div class="card">
+          <div class="us-tile-map" id="usTileMap" aria-label="US States tile map showing active chapters"></div>
+          <div class="legend">
+            <span class="legend-item"><span class="legend-swatch active"></span> Active</span>
+            <span class="legend-item"><span class="legend-swatch inactive"></span> Inactive</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <h2>Follow our social channels</h2>
+      <div class="grid-3 social-grid">
+        <div class="card">
+          <h3>Instagram</h3>
+          <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/Cn-1E2xM2oE/" data-instgrm-version="14" style=" background:#FFF; border:0; margin: 0; max-width:540px; padding:0; width:100%;"></blockquote>
+        </div>
+        <div class="card">
+          <h3>TikTok</h3>
+          <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@scout2015/video/6718335390845095173" data-video-id="6718335390845095173" style="max-width: 605px;min-width: 325px;"> <section> </section> </blockquote>
+        </div>
+        <div class="card">
+          <h3>YouTube</h3>
+          <div class="responsive-iframe">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed?listType=search&list=nonprofit%20community" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+      <script async src="https://www.instagram.com/embed.js"></script>
+      <script async src="https://www.tiktok.com/embed.js"></script>
+    </section>
+
+    <section class="container newsletter">
+      <h2>Join our newsletter</h2>
+      <form id="newsletterForm" class="card inline-form">
+        <input type="email" id="newsletterEmail" placeholder="you@example.org" aria-label="Email address" required>
+        <label class="consent"><input type="checkbox" id="newsletterConsent" required> I agree to receive updates via email.</label>
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+      <p id="newsletterSuccess" class="success" hidden>Thanks for subscribing!</p>
+      <p id="newsletterError" class="error" hidden>Subscription failed. Please try again.</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Example Organization. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
