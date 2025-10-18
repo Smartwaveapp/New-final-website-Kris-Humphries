@@ -1,0 +1,135 @@
+.hero {
+  position: relative;
+  padding: 7rem 0 4rem;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: -40% -20% auto;
+  height: 120%;
+  background: radial-gradient(ellipse at top, rgba(91, 75, 255, 0.35) 0%, rgba(91, 75, 255, 0) 65%);
+  z-index: 0;
+}
+
+.inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 3rem;
+}
+
+@media (min-width: 960px) {
+  .inner {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    align-items: center;
+  }
+}
+
+.copy {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.badge {
+  align-self: flex-start;
+  padding: 0.5rem 1.1rem;
+  border-radius: 999px;
+  background: rgba(0, 198, 174, 0.18);
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 0.95rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.title {
+  font-size: clamp(2.6rem, 4vw, 3.75rem);
+  line-height: 1.08;
+  font-weight: 700;
+  color: var(--neutral-900);
+}
+
+.description {
+  color: var(--neutral-500);
+  font-size: 1.15rem;
+  max-width: 640px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  color: var(--neutral-500);
+}
+
+.highlight {
+  background: rgba(255, 139, 148, 0.16);
+  border-radius: 999px;
+  padding: 0.45rem 0.9rem;
+  color: #d14c65;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.panel {
+  position: relative;
+  background: var(--surface);
+  border-radius: var(--radius-xl);
+  padding: 2.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+
+.panel::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(160deg, rgba(91, 75, 255, 0.18) 0%, rgba(0, 198, 174, 0.18) 60%, transparent 100%);
+  pointer-events: none;
+}
+
+.panelContent {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 2rem;
+}
+
+.panelHeading {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.panelTitle {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--neutral-900);
+}
+
+.panelSubtitle {
+  color: var(--neutral-500);
+  font-size: 0.95rem;
+}
+
+.stats {
+  display: grid;
+  gap: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

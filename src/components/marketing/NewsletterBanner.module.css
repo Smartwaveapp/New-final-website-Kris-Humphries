@@ -1,0 +1,64 @@
+.banner {
+  position: relative;
+  margin-bottom: 1.5rem;
+  background: linear-gradient(95deg, rgba(91, 75, 255, 0.92), rgba(0, 198, 174, 0.85));
+  border-radius: var(--radius-xl);
+  box-shadow: 0 20px 45px rgba(13, 18, 56, 0.22);
+  padding: 1.25rem 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  align-items: center;
+  color: #fff;
+}
+
+.content {
+  flex: 1 1 320px;
+  display: grid;
+  gap: 0.3rem;
+}
+
+.title {
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.controls {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.bannerButton {
+  background: rgba(255, 255, 255, 0.22) !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+  border: 1px solid rgba(255, 255, 255, 0.35) !important;
+}
+
+.bannerButton:hover,
+.bannerButton:focus-visible {
+  background: rgba(255, 255, 255, 0.3) !important;
+}
+
+.dismiss {
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  border-radius: 999px;
+  color: #fff;
+  padding: 0.35rem 0.95rem;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.dismiss:hover,
+.dismiss:focus-visible {
+  background: rgba(255, 255, 255, 0.28);
+  outline: none;
+}
