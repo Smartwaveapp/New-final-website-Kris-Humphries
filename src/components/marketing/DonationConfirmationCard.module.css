@@ -1,0 +1,41 @@
+.card {
+  background: var(--surface);
+  border-radius: var(--radius-xl);
+  border: 1px solid rgba(91, 75, 255, 0.12);
+  box-shadow: var(--shadow-sm);
+  padding: 2.4rem;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.header {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--neutral-900);
+}
+
+.subtitle {
+  color: var(--neutral-500);
+  font-size: 0.95rem;
+}
+
+.formRow {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .formRow {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.helper {
+  color: var(--neutral-500);
+  font-size: 0.85rem;
+}

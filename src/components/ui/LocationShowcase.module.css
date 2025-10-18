@@ -1,0 +1,55 @@
+.grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(91, 75, 255, 0.12);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.65), 0 16px 40px rgba(13, 18, 56, 0.08);
+  padding: 1.9rem;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.country {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--neutral-900);
+}
+
+.regionalLead {
+  font-size: 0.95rem;
+  color: var(--neutral-500);
+}
+
+.stateList {
+  display: grid;
+  gap: 1rem;
+}
+
+.stateItem {
+  display: grid;
+  gap: 0.35rem;
+  padding: 0.75rem 0.95rem;
+  border-radius: var(--radius-md);
+  background: rgba(91, 75, 255, 0.08);
+}
+
+.stateName {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--neutral-900);
+}
+
+.cities {
+  font-size: 0.85rem;
+  color: var(--neutral-500);
+}
+
+.focusAreas {
+  font-size: 0.85rem;
+  color: var(--neutral-500);
+}
