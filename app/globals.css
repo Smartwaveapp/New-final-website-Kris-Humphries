@@ -1,0 +1,345 @@
+:root {
+  color-scheme: light;
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #f7f7f9;
+  color: #1a1f36;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #f7f7f9;
+}
+
+a {
+  color: inherit;
+  text-decoration-color: rgba(56, 178, 172, 0.45);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+a:hover {
+  text-decoration-color: rgba(56, 178, 172, 0.75);
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  padding: 4rem 1.5rem 6rem;
+}
+
+@media (min-width: 768px) {
+  main {
+    padding: 5rem 3rem 7rem;
+  }
+}
+
+.donate-page {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+.donate-hero {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.donate-hero h1 {
+  margin: 0;
+  font-size: clamp(2.6rem, 3.2vw + 1rem, 3.8rem);
+  line-height: 1.1;
+}
+
+.donate-hero p {
+  font-size: clamp(1.05rem, 0.7vw + 0.9rem, 1.25rem);
+  margin: 0;
+  max-width: 72ch;
+  line-height: 1.7;
+}
+
+.donate-instruction-card {
+  position: relative;
+  border: 1px solid #cad2e2;
+  border-radius: 28px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.96) 0%, rgba(248, 250, 255, 0.96) 100%);
+  padding: clamp(1.5rem, 2vw + 1rem, 3rem);
+  overflow: hidden;
+  box-shadow: 0 24px 60px -40px rgba(15, 23, 42, 0.36);
+}
+
+.donate-instruction-card::after {
+  content: "";
+  position: absolute;
+  inset: -60px -40px auto auto;
+  width: 320px;
+  height: 320px;
+  background-image: url("/images/foundation-watermark.svg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+.donate-instruction-card header {
+  position: relative;
+  display: grid;
+  gap: 0.75rem;
+  margin-bottom: clamp(1.5rem, 1.2vw + 1rem, 2.5rem);
+}
+
+.donate-instruction-card header h2 {
+  margin: 0;
+  font-size: clamp(1.8rem, 1.4vw + 1.2rem, 2.6rem);
+}
+
+.donate-instruction-card header p {
+  margin: 0;
+  line-height: 1.7;
+  max-width: 72ch;
+  color: #475569;
+}
+
+.donate-instruction-grid {
+  position: relative;
+  display: grid;
+  gap: 1.1rem;
+}
+
+@media (min-width: 720px) {
+  .donate-instruction-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.donate-instruction-item {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: flex-start;
+  gap: 1.1rem;
+  padding: 1rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(203, 213, 225, 0.7);
+  backdrop-filter: blur(6px);
+}
+
+.donate-instruction-item strong {
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: #334155;
+}
+
+.donate-instruction-item span {
+  color: #0f172a;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.donate-instruction-item small {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.donate-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(145deg, #0ea5e9, #38bdf8);
+  box-shadow: 0 12px 28px -18px rgba(14, 165, 233, 0.9);
+}
+
+.donate-icon svg {
+  width: 22px;
+  height: 22px;
+  color: #f8fafc;
+}
+
+.donate-verification {
+  display: grid;
+  gap: 1.5rem;
+  border-radius: 24px;
+  background: #0f172a;
+  color: #f1f5f9;
+  padding: clamp(1.5rem, 2vw + 1rem, 3rem);
+  position: relative;
+  overflow: hidden;
+}
+
+.donate-verification::before {
+  content: "";
+  position: absolute;
+  inset: auto -40px -80px auto;
+  width: 240px;
+  height: 240px;
+  background: radial-gradient(circle at top right, rgba(56, 189, 248, 0.34), transparent 65%);
+  pointer-events: none;
+}
+
+.donate-verification h3 {
+  margin: 0;
+  font-size: clamp(1.7rem, 1.2vw + 1.2rem, 2.4rem);
+}
+
+.donate-verification p {
+  margin: 0;
+  line-height: 1.7;
+  color: rgba(226, 232, 240, 0.9);
+}
+
+.donate-verification .contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.donate-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  border-radius: 999px;
+  padding: 0.6rem 1rem;
+  background: rgba(148, 163, 184, 0.12);
+  border: 1px solid rgba(148, 163, 184, 0.32);
+  font-weight: 600;
+  color: #e2e8f0;
+  text-decoration: none;
+}
+
+.donate-chip svg {
+  width: 18px;
+  height: 18px;
+  color: #38bdf8;
+}
+
+.donate-supporting {
+  display: grid;
+  gap: 2rem;
+}
+
+.donate-usage-cards {
+  display: grid;
+  gap: 1.2rem;
+}
+
+@media (min-width: 900px) {
+  .donate-usage-cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .donate-story {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+    align-items: center;
+  }
+}
+
+.donate-card {
+  background: white;
+  border-radius: 20px;
+  padding: 1.5rem;
+  border: 1px solid rgba(203, 213, 225, 0.7);
+  box-shadow: 0 18px 40px -38px rgba(15, 23, 42, 0.45);
+  display: grid;
+  gap: 0.75rem;
+}
+
+.donate-card h4 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #0f172a;
+}
+
+.donate-card p {
+  margin: 0;
+  color: #475569;
+  line-height: 1.65;
+}
+
+.donate-highlight {
+  display: grid;
+  gap: 0.75rem;
+  background: rgba(14, 165, 233, 0.1);
+  border-radius: 20px;
+  padding: 1.5rem;
+  border: 1px solid rgba(14, 165, 233, 0.35);
+}
+
+.donate-highlight ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  display: grid;
+  gap: 0.4rem;
+  color: #1e293b;
+}
+
+.donate-highlight p {
+  margin: 0;
+  color: #1f2937;
+  line-height: 1.65;
+}
+
+.donate-highlight strong {
+  font-size: 1.05rem;
+  color: #0f172a;
+}
+
+.donate-quote {
+  position: relative;
+  background: #fff;
+  border-radius: 24px;
+  padding: 2rem;
+  border: 1px solid rgba(203, 213, 225, 0.65);
+  box-shadow: 0 16px 40px -30px rgba(15, 23, 42, 0.35);
+}
+
+.donate-quote::before {
+  content: "“";
+  position: absolute;
+  top: -18px;
+  left: 22px;
+  font-size: 5rem;
+  color: rgba(56, 189, 248, 0.25);
+}
+
+.donate-quote blockquote {
+  margin: 0;
+}
+
+.donate-quote p {
+  margin-top: 0.75rem;
+  margin-bottom: 0.2rem;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #1e293b;
+}
+
+.donate-quote figcaption {
+  margin-top: 0.75rem;
+  display: grid;
+  gap: 0.2rem;
+}
+
+.donate-quote span {
+  color: #475569;
+  font-weight: 600;
+}
+
+.donate-quote small {
+  color: #64748b;
+}

@@ -1,0 +1,13 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0f172a"/>
+  <g opacity="0.12">
+    <circle cx="260" cy="180" r="160" stroke="white" stroke-width="12"/>
+    <circle cx="930" cy="430" r="140" stroke="white" stroke-width="12"/>
+    <path d="M260 70C210 70 170 110 170 160C170 225 260 340 260 340C260 340 350 225 350 160C350 110 310 70 260 70ZM260 205C240 205 225 190 225 170C225 150 240 135 260 135C280 135 295 150 295 170C295 190 280 205 260 205Z" fill="white"/>
+  </g>
+  <text x="120" y="220" fill="#f1f5f9" font-family="'Inter', 'Segoe UI', sans-serif" font-size="72" font-weight="700">Support Community Change</text>
+  <text x="120" y="300" fill="#cbd5f5" font-family="'Inter', 'Segoe UI', sans-serif" font-size="40" font-weight="400">Donate securely by verified bank transfer</text>
+  <rect x="120" y="360" width="960" height="160" rx="28" fill="#1e293b" stroke="#38bdf8" stroke-width="3"/>
+  <text x="160" y="430" fill="#e2e8f0" font-family="'Inter', 'Segoe UI', sans-serif" font-size="34" font-weight="600">Radiant Futures Foundation</text>
+  <text x="160" y="480" fill="#94a3b8" font-family="'Inter', 'Segoe UI', sans-serif" font-size="26" font-weight="400">Bank Name • Account • Routing • EIN 82-7654321</text>
+</svg>
